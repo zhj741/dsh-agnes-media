@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agnes 生图 / 生视频",
+    "description": "接入 Agnes AI 生图与生视频：文生图、图生图、视频、首尾帧、参考图/音频；API Key、生图模型、视频档位可在插件页配置。",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Agnes Image / Video",
+    "description": "Agnes AI image and video generation: text-to-image, image-to-image, text-to-video, first/last-frame, image/audio reference; API key, image model and video tier are configurable on the plugin page.",
+    "detail": "docs/DETAIL.md"
+  }
+}

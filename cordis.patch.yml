@@ -1,0 +1,5 @@
+- insert:
+    - id: agnes-media
+      name: dsh-agnes-media
+      config:
+        skill: true

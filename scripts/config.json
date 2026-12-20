@@ -1,0 +1,20 @@
+{
+  "api_key": "sk-mNvqbgWMqw9Ops8mw8FziUB7fMUZwDViKlJEcrkYXisnNKJI",
+  "image": {
+    "size": "1K",
+    "ratio": "1:1",
+    "model": "agnes-image-2.5-flash"
+  },
+  "video": {
+    "model": "agnes-video-2.5-flash",
+    "size": "720P",
+    "mode": "text",
+    "seconds": "5",
+    "aspect_ratio": "16:9",
+    "wait": true,
+    "poll_interval": 5,
+    "max_wait": 3600,
+    "request_timeout": 180
+  },
+  "_说明": "由 dsh-agnes-media 插件页配置自动生成：API Key / 生图模型 / 生视频档位。手动改动会在下次保存插件配置时被覆盖。"
+}
